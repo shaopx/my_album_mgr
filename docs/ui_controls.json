@@ -1,0 +1,18 @@
+{
+  "next": {
+    "x": 942,
+    "y": 2034
+  },
+  "notes": [
+    "play detected from resource-id com.ximalaya.ting.android:id/main_vg_play_btn at 720,2034",
+    "next detected from UI text/desc/id at 942,2034",
+    "next overridden by CLI: 942,2034"
+  ],
+  "play": {
+    "x": 720,
+    "y": 2034
+  },
+  "schemaVersion": 1,
+  "source": "manual-override",
+  "updatedAt": "2026-06-07T08:56:19-07:00"
+}
